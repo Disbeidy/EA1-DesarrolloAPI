@@ -1,0 +1,8 @@
+{
+  "message": "Sensor creado exitosamente",
+  "sensor": {
+    "sensor_id": "s99",
+    "type": "presi\u00f3n",
+    "value": 150.5
+  }
+}

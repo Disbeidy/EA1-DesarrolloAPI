@@ -1,0 +1,5 @@
+{
+  "sensor_id": "s1",
+  "type": "temperatura",
+  "value": 22.5
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "sensor_id": "s1",
+    "type": "temperatura",
+    "value": 22.5
+  },
+  {
+    "sensor_id": "s2",
+    "type": "presi\u00f3n",
+    "value": 101.2
+  },
+  {
+    "sensor_id": "s3",
+    "type": "velocidad",
+    "value": 15.0
+  }
+]

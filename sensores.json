@@ -1,0 +1,23 @@
+[
+  {
+    "sensor_id": "s2",
+    "type": "presión",
+    "value": 101.2
+  },
+  {
+    "sensor_id": "s3",
+    "type": "velocidad",
+    "value": 15.0
+  },
+  {
+    "sensor_id": "s99",
+    "type": "presión",
+    "value": 150.5
+  },
+  {
+    "sensor_id": "s10",
+    "type": "temperatura",
+    "value": 25.5,
+    "timestamp": "2026-05-04T16:00:00"
+  }
+]

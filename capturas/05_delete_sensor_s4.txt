@@ -1,0 +1,8 @@
+{
+  "message": "Sensor eliminado exitosamente",
+  "sensor": {
+    "sensor_id": "s4",
+    "type": "temperatura",
+    "value": 35.0
+  }
+}

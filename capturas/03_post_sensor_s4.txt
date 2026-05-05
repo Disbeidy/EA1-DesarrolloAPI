@@ -1,0 +1,8 @@
+{
+  "message": "Sensor creado exitosamente",
+  "sensor": {
+    "sensor_id": "s4",
+    "type": "temperatura",
+    "value": 30.0
+  }
+}
